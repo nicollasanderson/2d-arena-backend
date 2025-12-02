@@ -1,0 +1,13 @@
+{
+  "name": "arena-combat-server",
+  "version": "2.0.0",
+  "description": "Backend autoritário para Arena Combat PvP com sistema de salas",
+  "main": "server.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js"
+  },
+  "dependencies": {
+    "ws": "^8.14.2"
+  }
+}
